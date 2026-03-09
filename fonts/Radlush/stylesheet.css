@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'Radlush';
+    src: url('Radlush-Regular.otf') format('opentype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: 'RadlushMedium';
+    src: url('Radlush-SemiCondensed.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'RadlushCondensed';
+    src: url('Radlush-Condensed.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'RadlushExpanded';
+    src: url('Radlush-Expanded.otf') format('opentype');
+}
+
+
+
